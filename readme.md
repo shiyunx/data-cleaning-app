@@ -2,7 +2,7 @@
 
 A simple data cleaning app built with Python, Pandas, and Streamlit. Supports CSV and XLSX uploads, automatically cleans column names, handles missing values, removes empty rows, columns and duplicates, and download cleaned data with data cleaning summary.
 
-### Features
+**Features**
 - CSV and XLSX file uploads.
 - Standardise column names.
 - Remove empty rows and columns.
@@ -22,3 +22,4 @@ A simple data cleaning app built with Python, Pandas, and Streamlit. Supports CS
 - Python
 - Pandas
 - Streamlit
+- Openpyxl

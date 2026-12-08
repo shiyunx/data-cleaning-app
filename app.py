@@ -26,7 +26,7 @@ if file is not None:
 
         # Data cleaning summary
         summary = pd.DataFrame({
-            "Metric": ["rows", "columns", "missing values", "duplicates"],
+            "data_check": ["rows", "columns", "missing values", "duplicates"],
             "before_data_cleaning": [
                 len(df),
                 len(df.columns),
