@@ -12,11 +12,11 @@ A simple data cleaning app built with Python, Pandas, and Streamlit. It supports
 - Data cleaning summary.
 - Download Excel.
 
+**Tools**
+Python, Pandas, Streamlit and Openpyxl
+
 [Click here to auto clean your data](https://data-cleaning-app-py.streamlit.app)
 
 <img src="images/1.png" width="500" height="500">
 <img src="images/2.png" width="500" height="500">
 <img src="images/3.png" width="500" height="500">
-
-### Tools
-Python, Pandas, Streamlit and Openpyxl
