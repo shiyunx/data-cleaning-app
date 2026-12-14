@@ -19,7 +19,4 @@ A simple data cleaning app built with Python, Pandas, and Streamlit. It supports
 <img src="images/3.png" width="500" height="500">
 
 ### Tools
-- Python
-- Pandas
-- Streamlit
-- Openpyxl
+Python, Pandas, Streamlit and Openpyxl
