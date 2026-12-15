@@ -13,7 +13,7 @@ A simple data cleaning app built with Python, Pandas, and Streamlit. It supports
 - Download Excel.
 
 **Tools**
-- Python, Pandas, Openpyxl and Streamlit
+- Python, Pandas, Openpyxl, Streamlit
 
 [Click here to auto clean your data](https://data-cleaning-app-py.streamlit.app)
 
