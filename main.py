@@ -16,8 +16,7 @@ def clean_data(df):
     # Clean text
     for col in df.select_dtypes(include="object").columns:
         df[col] = df[col].str.strip()
-        df[col] = df[col].replace(["", "NULL", "null", "None", "N/A", "NA", "nan"], pd.NA)
-        df[col] = df[col].fillna("Unknown")
+        df[col] = df[col].replace(["", "null", "none", "n/a"], pd.nan)
 
     # Fill missing numbers
     for col in df.select_dtypes(include="number").columns:
