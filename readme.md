@@ -13,10 +13,8 @@ A simple data cleaning app built with Python. It supports CSV and XLSX uploads, 
 - Download Excel.
 
 **Tools**
-- Python, Pandas, Numpy, Openpyxl, Streamlit
+- Python, Streamlit
 
 [Click here to auto clean your data](https://data-cleaning-app-py.streamlit.app)
 
 <img src="images/1.png" width="500" height="500">
-<img src="images/2.png" width="500" height="500">
-<img src="images/3.png" width="500" height="500">
