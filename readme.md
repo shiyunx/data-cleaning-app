@@ -1,6 +1,6 @@
 ## Data Cleaning App
 
-A simple data cleaning app built with python. It supports csv & xlsx uploads, automatically cleans column names, removes empty rows, columns, and duplicates, handles missing values, and generates downloadable cleaned data with a data cleaning summary.
+A simple data cleaning app built with python. It supports file uploads, automatically cleans column names, removes empty rows, columns, and duplicates, handles missing values, and generates downloadable cleaned data with a data cleaning summary.
 
 **Features**
 - File (csv & xlsx) uploads.
@@ -10,7 +10,7 @@ A simple data cleaning app built with python. It supports csv & xlsx uploads, au
 - Handle missing text and numeric values.
 - Remove duplicate records.
 - Data cleaning summary.
-- Download Excel.
+- Download Excel (xlsx).
 
 **Tools**
 - Python, Streamlit

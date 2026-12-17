@@ -11,9 +11,6 @@ def clean_data(df):
     df = df.dropna(how="all")
     df = df.dropna(axis=1, how="all")
 
-    # Remove duplicates
-    df = df.drop_duplicates()
-
     # Clean text
     for col in df.select_dtypes(include="object").columns:
         df[col] = df[col].str.strip()
@@ -22,5 +19,8 @@ def clean_data(df):
     # Fill missing numbers
     for col in df.select_dtypes(include="number").columns:
         df[col] = df[col].fillna(0)
+
+    # Remove duplicates
+    df = df.drop_duplicates()
 
     return df
